@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+echo "For your browser proxy: SOCKS 5, 127.0.0.1, 52804"
+exec ssh -v -4 -D 52804 -N "$@"
