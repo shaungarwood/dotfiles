@@ -1,3 +1,0 @@
-#!/usr/bin/env bash
-cd ~/vaults/cocam notes/
-nvim -c "NvimTreeOpen" -c "Obsidian today"

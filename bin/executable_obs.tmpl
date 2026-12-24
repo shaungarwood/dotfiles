@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+{{- if has .chezmoi.hostname .hostnames.work }}
+cd "$HOME/vaults/cocam notes" || exit 1
+{{- else }}
+cd "$HOME/vaults/All My Vault" || exit 1
+{{- end }}
+nvim -c "NvimTreeOpen" -c "Obsidian today"
