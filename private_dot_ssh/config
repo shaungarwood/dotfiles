@@ -11,3 +11,7 @@ Host work-mac2
 Host blunderbore chickadee distressed-phase kestrel magpie
     User csw
     HostName %h.tail3e170e.ts.net
+
+Host ladybug
+    User root
+    Hostname 192.168.88.1

@@ -68,7 +68,7 @@
       "Bash(gh auth status *)",
       "Bash(gh label list)",
       "Bash(gh label list *)",
-      "Bash(~/bin/ntfy*)"{{- if has .chezmoi.hostname .hostnames.work }},
+      "Bash(~/bin/ntfy*)",
       "mcp__claude_ai_Atlassian__getAccessibleAtlassianResources",
       "mcp__claude_ai_Atlassian__searchJiraIssuesUsingJql",
       "mcp__claude_ai_Atlassian__getJiraIssue",
@@ -156,7 +156,7 @@
       "mcp__circleci__find_flaky_tests",
       "mcp__circleci__get_latest_pipeline_status",
       "mcp__circleci__config_helper",
-      "mcp__circleci__analyze_resource_usage"{{- end }}
+      "mcp__circleci__analyze_resource_usage"
     ],
     "deny": [
       "Bash(gh pr comment *)",
@@ -172,7 +172,8 @@
   },
   "enabledPlugins": {
     "i-have-adhd@i-have-adhd": true,
-    "ruby-lsp@claude-plugins-official": true
+    "ruby-lsp@claude-plugins-official": true,
+    "google-multi-account@anthropic-plugin-directory": true
   },
   "extraKnownMarketplaces": {
     "i-have-adhd": {
